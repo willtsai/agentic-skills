@@ -60,10 +60,7 @@ Licensed under the Apache License 2.0; see ../../../LICENSES/Apache-2.0.txt.
 <!-- <Write this as an “I statement” that expresses the new capability from user perspective … i.e. After this scenario is implemented “I can do, x, y, z, steps in cloud native app developer and seamlessly etc... As a result <summarize positive impact on my work / business>  -->
 
 ### Detailed user experience
- <!-- <List of steps the user goes through from the start to the end of the scenario to provide more detailed view of exactly what the user is able to do given the new capabilities>  -->
-<!-- Step 1
-Step 2
-… -->
+<!-- Walk through the scenario from the user's first action to the result. If the feature changes what a developer writes or invokes, show a minimal example beside that step and describe what the developer observes. Label proposed syntax as illustrative. -->
 
 ## Key investments
 <!-- List the features required to enable this scenario(s). -->

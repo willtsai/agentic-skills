@@ -321,6 +321,7 @@ A feature specification is a concise product document, not a cabinet report:
 
 - Follow the template's heading names, levels, and order, filling placeholders and adjusting numbered scenario/feature entries as needed.
 - Describe user stories, journeys, and observable GUI, CLI, declarative-artifact, or general API experiences where relevant.
+- When a feature changes what developers write or invoke, show a minimal example beside the relevant step and say what the developer observes. For a Radius resource setting authored in Bicep, that means showing the property in its resource declaration and the effect of applying it. Label proposed syntax as illustrative.
 - Keep product dependencies, risks, and unknowns in the existing template sections.
 - Do not add cabinet decisions, staffing, specialist reports, technical evaluations, review verdicts, or extra sections and appendices.
 
