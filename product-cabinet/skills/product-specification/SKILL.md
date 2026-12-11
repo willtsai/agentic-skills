@@ -16,6 +16,7 @@ The specification is a product artifact, not a report of the cabinet's work. Thi
 - Use `references/feature-spec-template.md` as the authoritative structure unless the user explicitly supplies or requests another template.
 - Preserve its heading names, levels, and order. Replace the topic, author, scenario, and feature placeholders; repeat or remove numbered scenario and feature entries as needed. Do not add other headings, metadata fields, appendices, executive preambles, or closing reports.
 - Populate the existing sections with concise prose, bullets, and short user-facing examples. Remove instructional placeholder comments from the completed spec; retain source attribution.
+- When a feature changes what developers write or invoke, show a minimal example in the language or tool they use. Place it beside the relevant step and state what the developer observes. For a new setting on a Radius resource authored in Bicep, show where the property goes in the resource declaration and what changes when the developer applies it.
 - Do not add standalone acceptance-criteria, success-measures, rollout-plan, or open-decisions sections. Put relevant measurable outcomes in goals or positive user outcome, observable completion behavior in scenarios or detailed user experience, and unresolved product questions in the template's assumptions/questions section.
 - Exclude cabinet staffing, assignments, deliberations, votes, dissent, approvals, confidence scores, review verdicts, evidence inventories, technical option comparisons, and decision logs from the document. Do not hide them under existing headings.
 - Return a brief summary of material cabinet findings, unresolved blockers, and review limitations in agent chat outside the specification. If the spec is delivered inline, clearly separate that summary from the copyable document. Do not create extra reports unless requested.
@@ -55,7 +56,7 @@ Cover only the product surfaces relevant to the scenario:
 - **Declarative artifacts:** what users author, a minimal illustrative configuration, and the observable effect of applying or updating it.
 - **API:** general resource/operation shape, meaningful inputs and outputs, permissions, and user-visible error behavior; not exhaustive schemas or internal service contracts.
 
-Label proposed interface examples as illustrative when names or syntax are unsettled. Do not invent supported commands or contracts. Describe how relevant surfaces express the same capability without forcing every feature to have all four surfaces.
+Verify existing syntax against the product's schema, documentation, or source. Label proposed syntax as illustrative rather than presenting it as supported. Describe how relevant surfaces express the same capability without forcing every feature to have all four surfaces. GUI-only journeys do not need code.
 
 Prefer "An administrator revokes a key and subsequent requests are denied" over descriptions of cache invalidation, database tables, controller wiring, or request-processing algorithms. Technical terms are appropriate for developer-facing experiences; internal design is not.
 
